@@ -24,6 +24,7 @@ const sidebars = {
     'code_execution',
     'memory',
     'FAQ',
+    'maui_adventure_coalition_prompt',
     {
       type: 'category',
       label: 'Concepts',
